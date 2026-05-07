@@ -1,0 +1,19 @@
+# --- .NET Build Folders ---
+# These contain the compiled code and temporary objects
+**/bin/
+**/obj/
+
+# --- IDE - Visual Studio & VS Code ---
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+
+# --- Test Results ---
+# Generated when you run 'dotnet test'
+TestResults/
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
